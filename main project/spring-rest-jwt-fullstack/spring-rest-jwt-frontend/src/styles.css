@@ -1,0 +1,164 @@
+/* Global styles */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #3b82f6;
+    /* lighter blue */
+    color: #1e293b;
+    /* dark slate text for contrast */
+}
+
+/* Navbar */
+nav {
+    background-color: #2563eb;
+    /* medium bright blue */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.6);
+}
+
+nav a {
+    color: #dbeafe;
+    /* very light blue */
+    margin-left: 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #bfdbfe;
+    /* lighter blue on hover */
+    text-decoration: underline;
+}
+
+nav button {
+    background-color: #1e40af;
+    /* darker blue button */
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    margin-left: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+nav button:hover {
+    background-color: #1e3a8a;
+    /* even darker on hover */
+    transform: scale(1.05);
+}
+
+/* Container for forms and pages */
+.container {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #dbeafe;
+    /* very light blue container */
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.4);
+    color: #1e293b;
+    /* dark text */
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: #2563eb;
+    /* medium blue labels */
+}
+
+input {
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1.5px solid #93c5fd;
+    /* lighter blue border */
+    border-radius: 8px;
+    background-color: white;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+input::placeholder {
+    color: #a5b4fc;
+    /* soft light blue placeholder */
+}
+
+button {
+    padding: 0.7rem;
+    background-color: #2563eb;
+    /* bright blue */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #1e40af;
+    transform: scale(1.05);
+}
+
+/* Error & success messages */
+.error {
+    color: #dc2626;
+    /* red for errors */
+    margin-bottom: 1rem;
+}
+
+.success {
+    color: #16a34a;
+    /* green for success */
+    margin-bottom: 1rem;
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.pulse {
+    display: inline-block;
+    animation: pulse 2s infinite;
+    color: #2563eb;
+}
